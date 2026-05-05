@@ -1,0 +1,480 @@
+:root {
+  --rose: #d1908e;
+  --blue: #bcc6df;
+  --cream: #f2f1e4;
+  --ink: #111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Italianno", cursive;
+  overflow-x: hidden;
+}
+
+.site-header {
+  align-items: center;
+  background: var(--rose);
+  display: flex;
+  gap: clamp(18px, 5vw, 86px);
+  min-height: 90px;
+  padding: 4px clamp(16px, 3vw, 39px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  align-items: center;
+  color: #f0dacb;
+  display: flex;
+  flex: 0 0 auto;
+  font-family: "Lavishly Yours", cursive;
+  font-size: clamp(24px, 3.4vw, 53px);
+  gap: 14px;
+  line-height: 0.92;
+  text-align: center;
+  text-decoration: none;
+}
+
+.brand img {
+  height: clamp(64px, 8vw, 172px);
+  width: clamp(64px, 8vw, 172px);
+}
+
+nav {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+}
+
+nav a {
+  color: var(--blue);
+  font-size: clamp(30px, 5vw, 80px);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.panel {
+  min-height: calc(100vh - 90px);
+  position: relative;
+}
+
+.home {
+  background-image: url("https://www.figma.com/api/mcp/asset/876c52e1-a5cb-42cd-a906-606d48b13077");
+  background-position: center top;
+  background-size: cover;
+  display: grid;
+  grid-template-columns: minmax(270px, 1fr) minmax(280px, 1.2fr) minmax(180px, 0.8fr);
+  padding: clamp(70px, 10vw, 175px) clamp(28px, 6vw, 110px) 120px;
+}
+
+.quote {
+  align-self: start;
+  background: var(--blue);
+  border-radius: 42px;
+  box-shadow: 0 4px 4px rgb(0 0 0 / 25%);
+  font-size: clamp(35px, 5.2vw, 73px);
+  line-height: 1.05;
+  max-width: 860px;
+  padding: 32px 28px;
+  text-align: center;
+}
+
+.quote p {
+  margin: 0 0 16px;
+}
+
+.portrait-wrap {
+  align-self: center;
+  justify-self: center;
+  max-width: 632px;
+  position: relative;
+  width: min(44vw, 520px);
+}
+
+.portrait-wrap::before {
+  content: "";
+  display: block;
+  padding-top: 100%;
+}
+
+.portrait,
+.portrait-frame {
+  inset: 0;
+  position: absolute;
+}
+
+.portrait {
+  border-radius: 45%;
+  height: 68%;
+  left: 18%;
+  object-fit: cover;
+  top: 13%;
+  width: 64%;
+}
+
+.portrait-frame {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.ornate-button {
+  align-items: center;
+  align-self: end;
+  color: #000;
+  display: grid;
+  justify-self: center;
+  max-width: 320px;
+  position: relative;
+  text-decoration: none;
+  width: 80%;
+}
+
+.ornate-button img {
+  grid-area: 1 / 1;
+  width: 100%;
+}
+
+.ornate-button span {
+  font-size: clamp(42px, 6vw, 80px);
+  grid-area: 1 / 1;
+  justify-self: center;
+  line-height: 1;
+  margin-top: -4%;
+}
+
+.bio {
+  background:
+    url("https://www.figma.com/api/mcp/asset/8ead5ad6-3e1f-476a-9a95-8d00816cf4a7") center 2% / min(1200px, 114vw) auto no-repeat,
+    url("https://www.figma.com/api/mcp/asset/54937520-88cd-4e74-b82c-98b8fb659087") center / cover;
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: center;
+  padding: 110px 14vw 130px;
+}
+
+.script-copy {
+  font-family: "La Belle Aurore", cursive;
+  font-size: clamp(18px, 2.2vw, 32px);
+  line-height: 1.45;
+  margin: 0 auto;
+  max-width: 1848px;
+  text-align: center;
+}
+
+.script-copy p {
+  margin: 0;
+}
+
+.locket {
+  align-self: center;
+  color: var(--rose);
+  display: grid;
+  text-decoration: none;
+  width: min(360px, 42vw);
+}
+
+.locket img,
+.locket span {
+  grid-area: 1 / 1;
+}
+
+.locket img {
+  width: 100%;
+}
+
+.locket span {
+  align-self: center;
+  font-size: clamp(36px, 7vw, 80px);
+  justify-self: 27%;
+  margin-top: 16%;
+}
+
+.skills {
+  display: grid;
+  gap: clamp(28px, 4vw, 64px);
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  padding: clamp(28px, 4vw, 55px) clamp(16px, 3.8vw, 39px) 110px;
+}
+
+.skill-card,
+.resume-card {
+  background: var(--blue);
+  border-radius: 44px;
+  min-height: 68vh;
+  padding: clamp(24px, 4vw, 68px);
+}
+
+.skills h2,
+.skills h3 {
+  color: var(--rose);
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.skills h2 {
+  font-size: clamp(46px, 7vw, 85px);
+  line-height: 1;
+  margin: 0 0 18px;
+  text-align: center;
+}
+
+.skills h3 {
+  font-size: clamp(36px, 5.6vw, 70px);
+  margin: 28px 0 8px;
+}
+
+.skills li {
+  font-size: clamp(28px, 4.5vw, 58px);
+  line-height: 1.05;
+  margin: 0 0 8px;
+}
+
+.resume-paper {
+  align-items: center;
+  background: var(--cream);
+  display: flex;
+  font-size: clamp(42px, 6vw, 80px);
+  justify-content: center;
+  margin: 28px auto 0;
+  min-height: 58vh;
+  text-align: center;
+  width: min(82%, 822px);
+}
+
+.projects {
+  background:
+    linear-gradient(rgb(242 241 228 / 35%), rgb(242 241 228 / 35%)),
+    url("https://www.figma.com/api/mcp/asset/876c52e1-a5cb-42cd-a906-606d48b13077") center / cover;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1.1fr minmax(300px, 0.9fr);
+  padding: 36px clamp(16px, 4vw, 112px) 110px;
+}
+
+.gallery {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, minmax(130px, 1fr));
+}
+
+.painting {
+  background: #e7ddcc;
+  border: 10px solid #a98c57;
+  box-shadow: 0 9px 18px rgb(0 0 0 / 22%);
+  color: rgb(0 0 0 / 0%);
+  cursor: pointer;
+  font-family: "Italianno", cursive;
+}
+
+.painting:hover,
+.painting:focus-visible {
+  color: #000;
+}
+
+.painting.tall {
+  grid-row: span 3;
+}
+
+.painting.wide {
+  grid-column: span 2;
+}
+
+.painting.square {
+  aspect-ratio: 1;
+}
+
+.painting.slim {
+  grid-row: span 2;
+}
+
+.painting.lower {
+  align-self: end;
+}
+
+.selected {
+  align-items: center;
+  border-radius: 50%;
+  color: #000;
+  display: flex;
+  font-size: clamp(32px, 4.5vw, 68px);
+  justify-content: center;
+}
+
+.project-detail {
+  background: rgb(242 241 228 / 92%);
+  border: 4px solid var(--rose);
+  min-height: 62vh;
+  padding: clamp(24px, 4vw, 56px);
+  position: relative;
+}
+
+.project-detail h2 {
+  font-size: clamp(44px, 6vw, 80px);
+  font-weight: 400;
+  margin: 0 0 40px;
+  text-align: center;
+}
+
+.project-detail p,
+.tip {
+  font-size: clamp(30px, 4vw, 56px);
+  line-height: 1.05;
+}
+
+.close-button {
+  background: var(--blue);
+  border: 2px solid #000;
+  border-radius: 50%;
+  cursor: pointer;
+  font-family: "Italianno", cursive;
+  font-size: 52px;
+  height: 76px;
+  position: absolute;
+  right: 28px;
+  top: 28px;
+  width: 76px;
+}
+
+.tip {
+  background: var(--blue);
+  border-radius: 50%;
+  margin: 50px 0 0 auto;
+  max-width: 260px;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.contact {
+  background:
+    linear-gradient(rgb(242 241 228 / 10%), rgb(242 241 228 / 10%)),
+    url("https://www.figma.com/api/mcp/asset/54937520-88cd-4e74-b82c-98b8fb659087") center / cover;
+  display: grid;
+  place-items: center;
+  padding: 80px clamp(16px, 5vw, 120px) 130px;
+}
+
+.postcard {
+  background: #f5ebd8;
+  border: 6px solid #c9ad75;
+  box-shadow: 0 14px 28px rgb(0 0 0 / 18%);
+  display: grid;
+  gap: 24px 58px;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1180px;
+  min-height: 620px;
+  padding: clamp(28px, 5vw, 70px);
+  width: 100%;
+}
+
+.postcard label {
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(42px, 6vw, 80px);
+  line-height: 1;
+}
+
+.postcard label:first-child {
+  grid-row: span 3;
+}
+
+.postcard textarea,
+.postcard input {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid #735c40;
+  font: 32px Georgia, serif;
+  outline: none;
+  padding: 8px;
+}
+
+.postcard textarea {
+  border: 2px solid #735c40;
+  flex: 1;
+  min-height: 360px;
+  resize: vertical;
+}
+
+.postcard button {
+  background: transparent;
+  border: 0;
+  color: #000;
+  cursor: pointer;
+  font-family: "Italianno", cursive;
+  font-size: clamp(54px, 7vw, 91px);
+  justify-self: end;
+}
+
+.site-footer {
+  align-items: center;
+  background: var(--rose);
+  display: flex;
+  height: 100px;
+  justify-content: center;
+}
+
+.site-footer img {
+  height: 100px;
+  width: 100px;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    align-items: stretch;
+    flex-direction: column;
+    position: relative;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    justify-content: center;
+  }
+
+  .home,
+  .skills,
+  .projects,
+  .postcard {
+    grid-template-columns: 1fr;
+  }
+
+  .home {
+    gap: 28px;
+    padding-top: 42px;
+  }
+
+  .portrait-wrap {
+    width: min(76vw, 420px);
+  }
+
+  .ornate-button {
+    align-self: center;
+  }
+
+  .bio {
+    padding-inline: 7vw;
+  }
+
+  .gallery {
+    min-height: 600px;
+  }
+
+  .postcard label:first-child {
+    grid-row: auto;
+  }
+}
